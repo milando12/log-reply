@@ -1,0 +1,10 @@
+{
+  "name": "log-reply",
+  "version": "0.1.0",
+  "description": "Log-style labels for Claude Code replies: an output style with the rule, and a mod that draws each label as a colored badge",
+  "author": {
+    "name": "milando12"
+  },
+  "repository": "https://github.com/milando12/log-reply",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "log-reply",
+  "owner": {
+    "name": "milando12"
+  },
+  "description": "Log-style labels for Claude Code replies",
+  "plugins": [
+    {
+      "name": "log-reply",
+      "source": "./plugins/log-reply",
+      "description": "Log-style labels for Claude Code replies: an output style with the rule, and a mod that draws each label as a colored badge"
+    }
+  ]
+}
